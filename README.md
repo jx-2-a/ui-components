@@ -1,5 +1,7 @@
 # UI Components
 
+[控件设计偏好](CONTROL_PREFERENCES.md) · 布局、表单、列表、主题与交互状态
+
 ## WorkspaceList
 
 将整个 `list/` 复制到项目静态目录。使用支持 dialog 和 Popover API 的现代浏览器，通过 HTTP 加载，无需安装依赖。示例假定页面与 list 目录同级。
